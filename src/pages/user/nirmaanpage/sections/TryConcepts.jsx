@@ -32,7 +32,7 @@ import PreviewPlayer from './PreviewPlayer.jsx'
  * in the tree — React would unmount the running one, and the video a visitor was
  * halfway through would restart from the top of its window.
  */
-const CDN = 'https://d16oouzhglk9tq.cloudfront.net/hls'
+const CDN = '/uploads/hls' // served by the site itself since the move off AWS CloudFront
 const mmss = (m, s) => m * 60 + s
 
 const PREVIEWS = [
